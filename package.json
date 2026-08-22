@@ -1,0 +1,35 @@
+{
+  "name": "luckydraw",
+  "version": "0.2.0",
+  "description": "Open-source Discord giveaway bot with weighted entries, requirements, templates and persistent scheduling.",
+  "keywords": ["discord", "discord-bot", "discordjs", "giveaways", "open-source", "nodejs"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/9q2istoxic/LuckyDraw.git"
+  },
+  "bugs": {
+    "url": "https://github.com/9q2istoxic/LuckyDraw/issues"
+  },
+  "homepage": "https://github.com/9q2istoxic/LuckyDraw#readme",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node --test",
+    "lint": "eslint src tests"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "14.27.0",
+    "dotenv": "17.2.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "eslint": "^9.15.0"
+  },
+  "license": "MIT"
+}
